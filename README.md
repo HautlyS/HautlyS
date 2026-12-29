@@ -56,6 +56,15 @@
 
 ## 🔥 Featured Projects
 
+### 🌋 [Vulcan Observatory](https://vulcao.org)
+**Community environmental monitoring** — Regional observatory for Poços de Caldas and the surrounding volcanic region: daily regional news, open funding calls, cultural map and a community network  
+`Next.js` `TypeScript` `Supabase` `Cloudflare Workers`  
+[Live site](https://vulcao.org) · [Source](https://github.com/guardioesdaterra/Vulcan-Observatory) · [Public mirror](https://vulcanobservatory.github.io/ObservatorioDoVulcao/)
+
+### 🗺️ [EG-Maps](https://guardioesdaterra.github.io/EG-Maps/)
+**Open-source territorial data platform** — Environmental and cultural data with automated daily syncs and a searchable map of funding opportunities  
+`TypeScript` `PostgreSQL` `Open data`
+
 ### 🌀 [Vortex-R3D](https://github.com/HautlyS/Vortex-R3D)
 **VR Techno Sutra System** — Cross-platform 360° immersive experience  
 `Rust` `Bevy` `WebGPU` `WASM` `3D Audio`
@@ -67,6 +76,15 @@
 ### 🔐 [RUSSH](https://github.com/HautlyS/RUSSH) ⭐
 **SSH Client** — Pure Rust SSH implementation  
 `Rust` `Networking` `Security`
+
+---
+
+## 📈 Recent Activity
+
+- **Dec 2026** — Documentation fixes merged upstream in [Tauri docs](https://github.com/tauri-apps/tauri-docs/pull/4371) and [Hono](https://github.com/honojs/website/pull/1028), with more pull requests open across Vite, Vue, Svelte, Prettier, React, Astro, Lit, Bootstrap, MUI, webpack, Koa, Jest and Testing Library.
+- **Dec 2026** — [Vulcan Observatory](https://vulcao.org) publishing daily: regional news, open funding calls and the community map, plus the public mirror under GPL-3.0.
+- **Dec 2026** — [EG-Maps](https://guardioesdaterra.github.io/EG-Maps/) running automated daily data refreshes, including ANM mining data and cultural agents.
+- **Feb 2026** — [Vortex-R3D](https://github.com/HautlyS/Vortex-R3D) v0.1.0 released; RCompress and RUSSH updated.
 
 ---
 
