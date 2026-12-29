@@ -17,6 +17,43 @@
 </div>
 
 
+## 🚀 Open Source Contributions
+
+**7 merged · 21 open** across 22 projects.
+
+| Project | Contribution | Status |
+|---------|--------------|--------|
+| [anattamodels/glb-viewer2](https://github.com/anattamodels/glb-viewer2) | [Set base path for Vite configuration](https://github.com/anattamodels/glb-viewer2/pull/1) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [anattamodels/glb-viewer2](https://github.com/anattamodels/glb-viewer2) | [Update eslint-plugin-react-hooks to version 8.0.0](https://github.com/anattamodels/glb-viewer2/pull/2) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [anattamodels/glb-viewer2](https://github.com/anattamodels/glb-viewer2) | [Set base path for Vite configuration](https://github.com/anattamodels/glb-viewer2/pull/3) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [bhumishop/BhumiShop](https://github.com/bhumishop/BhumiShop) | [feat: comprehensive mobile responsive breakpoints across entire app](https://github.com/bhumishop/BhumiShop/pull/3) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [honojs/website](https://github.com/honojs/website) | [docs(context-storage): clarify Cloudflare Workers compatibility flags](https://github.com/honojs/website/pull/1028) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) | [docs: fix the client-side checks link in the SvelteKit guide](https://github.com/tauri-apps/tauri-docs/pull/4371) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs) | [docs: fix Windows installer links in the Tauri 1.4 announcement](https://github.com/tauri-apps/tauri-docs/pull/4372) | ![Merged](https://img.shields.io/badge/merged-8250df?style=flat-square) |
+| [11ty/docs](https://github.com/11ty/docs) | [Fix stale external anchors in the Eleventy docs](https://github.com/11ty/docs/pull/2453) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [discere-os/gegl.wasm](https://github.com/discere-os/gegl.wasm) | [docs: license references and a working import example](https://github.com/discere-os/gegl.wasm/pull/1) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [koajs/koa](https://github.com/koajs/koa) | [docs: fix the app.listen() link to Node.js](https://github.com/koajs/koa/pull/2151) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [lit/lit.dev](https://github.com/lit/lit.dev) | [Fix MDN lifecycle callback links in the Lit 3 docs](https://github.com/lit/lit.dev/pull/1491) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [lizTheDeveloper/solarpunk_utopia](https://github.com/lizTheDeveloper/solarpunk_utopia) | [Critical Frontend Issues - Authentication Broken & UI Not Loading](https://github.com/lizTheDeveloper/solarpunk_utopia/pull/4) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [mui/material-ui](https://github.com/mui/material-ui) | [[material-ui][docs] Fix webpack links in the styles FAQ](https://github.com/mui/material-ui/pull/50320) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | [feat: Add MCP authentication command with OAuth and API key support](https://github.com/NousResearch/hermes-agent/pull/4389) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [prettier/prettier](https://github.com/prettier/prettier) | [docs: repair the trailing comma reference link](https://github.com/prettier/prettier/pull/20940) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [reactjs/react.dev](https://github.com/reactjs/react.dev) | [Fix missing MDN targets in the React DOM reference](https://github.com/reactjs/react.dev/pull/8810) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [sveltejs/kit](https://github.com/sveltejs/kit) | [docs: fix the Vite config links in the FAQ](https://github.com/sveltejs/kit/pull/18205) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [sveltejs/kit](https://github.com/sveltejs/kit) | [docs: fix MDN links in the accessibility guide](https://github.com/sveltejs/kit/pull/18206) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [testing-library/testing-library-docs](https://github.com/testing-library/testing-library-docs) | [Fix stale external links in the query guides](https://github.com/testing-library/testing-library-docs/pull/1642) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [twbs/bootstrap](https://github.com/twbs/bootstrap) | [docs: fix reference links in the grid and stretched link guides](https://github.com/twbs/bootstrap/pull/43846) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [viliusle/miniPaint](https://github.com/viliusle/miniPaint) | [reset.css: show disabled buttons instead of hiding them](https://github.com/viliusle/miniPaint/pull/464) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [vitejs/docs-pt](https://github.com/vitejs/docs-pt) | [docs(pt): link server.watcher to ViteDevServer](https://github.com/vitejs/docs-pt/pull/1138) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [vitejs/docs-pt](https://github.com/vitejs/docs-pt) | [docs(pt): document the kind of both hot update hooks](https://github.com/vitejs/docs-pt/pull/1139) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [vuejs-translations/docs-pt](https://github.com/vuejs-translations/docs-pt) | [docs(pt): corrigir duas âncoras nas referências da API](https://github.com/vuejs-translations/docs-pt/pull/269) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [vuejs-translations/docs-pt](https://github.com/vuejs-translations/docs-pt) | [docs: atualiza links do MDN sobre eventos, iteráveis e componentes web](https://github.com/vuejs-translations/docs-pt/pull/270) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [vuejs/router](https://github.com/vuejs/router) | [docs: fix a typo in the Data Loaders RFC](https://github.com/vuejs/router/pull/3090) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [webpack/webpack.js.org](https://github.com/webpack/webpack.js.org) | [docs: fix MDN links for charset and nonce](https://github.com/webpack/webpack.js.org/pull/8551) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+| [withastro/docs](https://github.com/withastro/docs) | [Fix reference links in the data fetching and v1 upgrade guides](https://github.com/withastro/docs/pull/15393) | ![Open](https://img.shields.io/badge/open-2ea44f?style=flat-square) |
+
+---
+
 ## 🔥 Featured Projects
 
 ### 🌀 [Vortex-R3D](https://github.com/HautlyS/Vortex-R3D)
